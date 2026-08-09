@@ -4,9 +4,9 @@
 
 MIT B.S. in Mechanical Engineering → KAIST M.S. in Mechanical Engineering (Microfluidics/MEMS) → currently M.S. Computer Science student at Georgia Tech (Computing Systems). First-author microfluidics researcher now building software for data, devices, and health.
 
-I'm most drawn to work where hardware meets computation — **medical devices, diagnostics, scientific computing, and the data platforms around them.** My background is unusual on purpose: I understand physical and biological systems *and* I build the software that models and manages them.
+I'm most drawn to work where hardware meets computation — **semiconductors, medical devices, diagnostics, scientific computing, and the data platforms around them.** My background is unusual on purpose: I understand physical & biological systems and I build the software that models and manages them.
 
-📍 Chicago-bound (relocating summer 2027) · Open to remote · Targeting software engineering, data engineering, and embedded / hardware-adjacent roles.
+📍 Open to relocation · Open to remote · Targeting software engineering, data engineering, and embedded / hardware-adjacent roles.
 
 ---
 
