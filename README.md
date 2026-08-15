@@ -2,55 +2,64 @@
 
 **Mechanical engineer turned software engineer — I build at the intersection of physical systems and software.**
 
-MIT B.S. in Mechanical Engineering → KAIST M.S. in Mechanical Engineering (Microfluidics/MEMS) → currently M.S. Computer Science student at Georgia Tech (Computing Systems). First-author microfluidics researcher now building software for data, devices, and health.
+MIT B.S. in Mechanical Engineering → KAIST M.S. in Mechanical Engineering (MEMS, microfluidics) → currently M.S. Computer Science at Georgia Tech (Computing Systems). First-author microfabrication researcher, now building software for data, devices, and health.
 
-I'm most drawn to work where hardware meets computation — **semiconductors, medical devices, diagnostics, scientific computing, and the data platforms around them.** My background is unusual on purpose: I understand physical & biological systems and I build the software that models and manages them.
+I'm drawn to work where hardware meets computation — **semiconductors, medical devices, diagnostics, scientific computing, and the data platforms around them.** I understand physical and biological systems, and I build the software that models and manages them.
 
-📍 Open to relocation · Open to remote · Targeting software engineering, data engineering, and embedded / hardware-adjacent roles.
+Open to relocation and remote. Targeting software engineering, data engineering, and hardware-adjacent roles.
 
 ---
 
 ## Featured Projects
 
+**[ECG Signal Pipeline](https://github.com/susanyoon/ecg-pipeline)**
+End-to-end pipeline over the PTB-XL clinical ECG dataset: WFDB signal ingestion, a normalized PostgreSQL schema, bandpass filtering and R-peak detection, interpretable feature extraction, and a baseline classifier evaluated on the dataset's official held-out fold. Includes a REST API and a clinical-facing dashboard.
+`Python` · `PostgreSQL` · `SciPy` · `scikit-learn` · `FastAPI` · `Streamlit` · `Docker`
+
+**[Chicago Transit Analytics](https://github.com/susanyoon/cta-analytics)**
+Data pipeline over 20+ years of public CTA ridership data — idempotent ETL, a normalized PostgreSQL schema with enforced constraints, analytical SQL, a REST API, and visualizations. Surfaced a 65% collapse in ridership during the pandemic and a recovery that still hasn't reached pre-2020 levels.
+`Python` · `PostgreSQL` · `FastAPI` · `Docker` · `pandas`
+
 **[NetScope — Network Traffic Analyzer](https://github.com/susanyoon/netscope)**
-A dockerized network-analysis service: parses PCAP captures, detects anomalies (port scans, DDoS-like traffic), and serves results through a REST API with an interactive dashboard.
-`Python` · `FastAPI` · `NetworkX` · `SQLite` · `Docker` · `GitHub Actions`
+Dockerized network-analysis tool: parses PCAP captures, aggregates packets into flows, detects port scans and traffic spikes, and serves results through a CLI and REST API.
+`Python` · `Scapy` · `FastAPI` · `SQLite` · `Docker` · `GitHub Actions`
 
-**[Chicago Transit Analytics Platform](https://github.com/susanyoon/cta-analytics)**
-An end-to-end data pipeline over public CTA transit data — ingestion, a SQL database, an API layer, and an analytics dashboard. Built to demonstrate data engineering on real, messy public data.
-`Python` · `SQL` · `REST API` · `Cloud deployment`
-
-**[Trading Research Platform](https://github.com/susanyoon/quantlab)**
-A configurable backtesting engine: pulls market data, runs multiple strategies, computes portfolio metrics, and visualizes performance. A study in clean data pipelines and model evaluation.
-`Python` · `Pandas` · `NumPy` · `scikit-learn` · `Matplotlib`
+**[QuantLab — Backtesting Platform](https://github.com/susanyoon/quantlab)**
+Configurable strategy-research platform with a pluggable strategy interface, a backtest engine that enforces no-lookahead bias by construction, risk-adjusted metrics, and walk-forward validation to guard against overfitting.
+`Python` · `pandas` · `NumPy` · `scikit-learn` · `Matplotlib`
 
 ---
 
 ## Currently Building
 
-- **GPU-Accelerated Microfluidic Diffusion Simulator** — a CUDA/C++ finite-difference solver that models concentration-gradient formation in microfluidic channels, benchmarked against a CPU baseline. Performance engineering meets the physics from my own research.
-- **Medical Device Signal Pipeline & Analytics** — an end-to-end system over real 12-lead ECG data: ingestion, storage, processing, an API, and ML classification with a clinical-facing dashboard.
+**GPU-Accelerated Diffusion Simulator** — a CUDA/C++ finite-difference solver for diffusion-advection transport, validated against analytical solutions and benchmarked against a CPU baseline. Applied to concentration-gradient formation in microfluidic channels, the physics from my own research.
 
 ---
 
 ## Technical Skills
 
 **Languages:** Python, C++, SQL
-**Systems & Data:** Databases, computer networks, REST APIs, data pipelines, Docker
-**ML & Analysis:** Machine learning, graph analysis, signal processing
-**Tools:** Git, Linux, GitHub Actions
-**Hardware / Fab:** Cleanroom microfabrication, MEMS design, CAD (SolidWorks)
+**Systems & Data:** PostgreSQL, REST APIs, ETL pipelines, computer networks, Docker
+**ML & Analysis:** scikit-learn, signal processing, numerical methods, statistical evaluation
+**Tools:** Git, Linux, GitHub Actions, pytest
+**Microfabrication:** MEMS design and fabrication, soft lithography (PDMS), cleanroom processes, CAD (SolidWorks)
 
 ---
 
 ## Background
 
-- 🎓 **M.S. Computer Science**, Georgia Tech (Computing Systems) - completing part-time alongside full-time work, expected 2028
-- 🔬 **M.S. Mechanical Engineering**, KAIST — cleanroom device fabrication, MEMS/bio-microfluidics
-- 🏛️ **B.S. Mechanical Engineering**, MIT
-- 📄 **First author**, *"Multi-layered Microfluidic Drug Screening Platform Enabling Simultaneous Generation of Linear and Logarithmic Concentration Gradients,"* BioChip Journal, 2024
-- 🌐 English / Korean (fluent)
+**M.S. Computer Science**, Georgia Tech (Computing Systems) — part-time, expected 2028
+
+**Graduate coursework**, UCLA Mechanical Engineering — MEMS fabrication, micro/nanoscale manufacturing, nanoscience
+
+**M.S. Mechanical Engineering**, KAIST — MEMS and bio-microfluidics, soft-lithography device fabrication
+
+**B.S. Mechanical Engineering**, MIT
+
+**Publication:** First author, *"Multi-layered Microfluidic Drug Screening Platform Enabling Simultaneous Generation of Linear and Logarithmic Concentration Gradients,"* BioChip Journal, 2024
+
+English / Korean (fluent)
 
 ---
 
-📫 Reach me on [LinkedIn](https://www.linkedin.com/in/jung-yun-susan-peceny-725695127/) · jyoon96@gatech.edu
+📫 [LinkedIn](https://www.linkedin.com/in/jung-yun-susan-peceny-725695127/) · jyoon96@gatech.edu
